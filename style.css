@@ -1,0 +1,149 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    /* Кўзни толиқтирмайдиган юмшоқ фон */
+    background-color: #f0f4f8; 
+    color: #2d3748;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.app-container {
+    background: #ffffff;
+    width: 100%;
+    max-width: 750px;
+    border-radius: 16px;
+    padding: 40px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+}
+
+.quiz-header {
+    margin-bottom: 30px;
+    border-bottom: 2px solid #edf2f7;
+    padding-bottom: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #1a202c;
+    font-size: 26px;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+/* Прогресс бар дизайни */
+.progress-container {
+    width: 100%;
+    height: 8px;
+    background-color: #e2e8f0;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    height: 100%;
+    background-color: #4299e1; /* Юмшоқ кўк ранг */
+    width: 0%;
+    transition: width 0.4s ease;
+}
+
+.question-tracker {
+    text-align: center;
+    font-size: 14px;
+    color: #718096;
+    font-weight: 500;
+}
+
+.question-text {
+    font-size: 20px;
+    color: #2d3748;
+    margin-bottom: 25px;
+    line-height: 1.6;
+    font-weight: 600;
+}
+
+.btn-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.btn {
+    width: 100%;
+    background: #f7fafc;
+    border: 2px solid #e2e8f0;
+    color: #4a5568;
+    padding: 16px 20px;
+    text-align: left;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    font-size: 16px;
+    line-height: 1.5;
+    font-weight: 500;
+}
+
+.btn:hover:not([disabled]) {
+    background: #edf2f7;
+    border-color: #cbd5e0;
+    transform: translateY(-1px);
+}
+
+/* Тўғри ва нотуғри жавоблар учун юмшоқ ранглар */
+.btn.correct {
+    background: #c6f6d5;
+    color: #22543d;
+    border-color: #68d391;
+}
+
+.btn.wrong {
+    background: #fed7d7;
+    color: #742a2a;
+    border-color: #fc8181;
+}
+
+.btn:disabled {
+    cursor: not-allowed;
+}
+
+.next-btn {
+    background: #4299e1;
+    color: white;
+    border: none;
+    padding: 14px 28px;
+    font-size: 16px;
+    border-radius: 10px;
+    cursor: pointer;
+    display: block;
+    margin: 30px auto 0;
+    font-weight: 600;
+    transition: background 0.3s ease;
+    box-shadow: 0 4px 6px rgba(66, 153, 225, 0.2);
+}
+
+.next-btn:hover {
+    background: #3182ce;
+}
+
+/* Мобил қурилмалар учун мослашув */
+@media (max-width: 600px) {
+    .app-container {
+        padding: 25px 20px;
+    }
+    .question-text {
+        font-size: 18px;
+    }
+    .btn {
+        font-size: 15px;
+        padding: 14px 16px;
+    }
+}
